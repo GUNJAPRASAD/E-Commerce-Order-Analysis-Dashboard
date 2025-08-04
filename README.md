@@ -25,7 +25,4 @@ This Power BI project analyzes E-commerce order data from 2016 to 2019 to uncove
 ## File
 - `sales analysis.pbix`: Complete interactive dashboard
 
-## How to Use
-1. Open the `.pbix` file in Power BI Desktop
-2. Use slicers to explore the data
-3. Hover on visuals for insights
+
